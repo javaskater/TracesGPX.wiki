@@ -6,4 +6,7 @@
 # Ressources:
 1. OpenStreemap [OpenStreetMap au sujet des fichiers FIT](http://wiki.openstreetmap.org/wiki/FIT) 
 1. Source Python très inrtéressante [DCooper next Generation Python](https://github.com/dtcooper/python-fitparse/tree/ng)
+  *  Il en a fait [Un package Python sur le REPO Python!!!](https://pypi.python.org/pypi/fitparse/1.0.0)
 1. on a même un GEM / Ruby [Ruby/Gem for FitFiles](https://github.com/tjwallace/fit)
+1. on a même un projet PHP [Analyse FITFiles in PHP](https://github.com/adriangibbons/php-fit-file-analysis)
+  * En faire un module Wordpress ?
